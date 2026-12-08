@@ -1,7 +1,7 @@
 # physics-html-courseware
 
 **一份 HTML 课件，同时拥有 PPT 式翻页逐步、三维交互动画和希沃式课堂板书。**
-不再在 PPT 与 HTML 之间来回切换。
+演示与板书在同一份课件中完成，无需在 PPT 与 HTML 之间切换。
 
 [在线体验](https://18550888581.github.io/physics-html-courseware/) ·
 [示例一：复合场中的六个装置](https://18550888581.github.io/physics-html-courseware/examples/magnetism-devices.html) ·
